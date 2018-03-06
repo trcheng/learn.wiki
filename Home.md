@@ -1,6 +1,6 @@
 # cs231n笔记
 
-## 1 python numpy
+## 1 python numpy [课程教程](http://cs231n.github.io/python-numpy-tutorial/)
 ### python 语法糖和列表生成器
 列表生成器是一种重要的语法糖;    
 其他常用语法糖：    
